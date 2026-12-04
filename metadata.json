@@ -1,0 +1,6 @@
+{
+  "name": "Build You",
+  "description": "Secure startup & investor platform with two-stage idea reveal, digital NDAs, dynamic watermarking, and SHA-256 proof of ownership.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
